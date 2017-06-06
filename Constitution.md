@@ -8,7 +8,7 @@ Upon joining, you will receive a DNACoin that will be registered as a token on a
 
 After a critical mass of 5,000 members have joined, every member will be able to exercise their vote equally. To bootstrap the DNA Democracy, voting status initially is by invitation, and vote of inclusion (*).
 
-Additional DNACoin may be issued for developers, miners, or analysers, but they cannot be used for voting [only one coin per ID will have voting rights].
+Additional DNACoin may be issued for developers, miners, or analysers, but they cannot be used for voting [only one coin per human will have voting rights].
 
 (*) vote of inclusion is as follows:
 - First member invites Second member
