@@ -2,7 +2,7 @@ Welcome to the DNA Democracy.
 
 This is the constitution of this Democracy and its rules will be implemented by a Smart Contract registered on a public Blockchain. A supermajority of 75% of votes is necessary to amend this constitution.
 
-If you are a human willing to contribute your DNA for our collective, you have a voice in this democracy. Our goal is to ensure that our DNA is used in our favour and that the benefits of its use are shared fairly.
+If you are a human willing to contribute your DNA for our collective, you have a voice in this democracy. Our goal is to ensure that our DNA is used in our favour and that the benefits of its use are shared fairly. We recognize that the potential of our DNA will only be unlocked with truly universal sharing that respects each person's rights and wishes.
 
 Upon joining, you will receive a DNACoin that will be registered as a token on a public blockchain. DNACoin will give you a vote in the governance of our DNA. 
 
